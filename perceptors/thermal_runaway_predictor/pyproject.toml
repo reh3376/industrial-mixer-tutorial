@@ -5,7 +5,7 @@ description = "ML thermal runaway predictor"
 authors = [{ name = "John Doe", email = "john.doe@composabl.com" }]
 dependencies = [
     "composabl-core",
-    "scikit-learn==1.2.2"
+    "scikit-learn==1.5.0"
 ]
 
 [composabl]
